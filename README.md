@@ -2,6 +2,7 @@
 
 A **ServiceNow Lux (AIUX)** web application featuring **Hunter Assassin**, a playable 2D top-down stealth action game built with **Lit Web Components**, **HTML5 Canvas**, and **Web Audio API**, alongside the **Home** and **Incidents** pages.
 
+> **Built for #44 The AIUX Game Challenge** — inspired by [Nathan Firth's #44 The AIUX Game Challenge post](https://www.linkedin.com/posts/nathanfirth_the-aiux-game-challenge-activity-7523850552741412865-Uwvo).
 
 ## Highlights
 
