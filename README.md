@@ -2,6 +2,8 @@
 
 A **ServiceNow Lux (AIUX)** web application featuring **Hunter Assassin**, a playable 2D top-down stealth action game built with **Lit Web Components**, **HTML5 Canvas**, and **Web Audio API**, alongside the **Home** and **Incidents** pages.
 
+<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7533716067467100160?compact=1" height="399" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>
+
 ## Highlights
 
 - **Playable Top-Down Stealth Game (`/hunter-assassin`)**
