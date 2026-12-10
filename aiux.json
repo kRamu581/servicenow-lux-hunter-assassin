@@ -1,0 +1,14 @@
+{
+  "name": "CampusDemo",
+  "projectId": "x_1956908_campusde_campusdemo",
+  "basename": "campusdemo",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": true,
+  "development": {
+    "token": ""
+  },
+  "build": {
+    "exclude": ["**/*.test.js", "**/test/**"]
+  }
+}

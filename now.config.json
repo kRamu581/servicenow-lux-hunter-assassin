@@ -1,0 +1,15 @@
+{
+  "scope": "x_1956908_campusde",
+  "scopeId": "a98081c11d264b4da7fd9a78f040af6d",
+  "name": "CampusDemo",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true,
+  "staticContent": {
+    "assets": {
+      "./public/**": {
+        "publicPath": "[$config.aiux.basename]/public"
+      }
+    }
+  }
+}
